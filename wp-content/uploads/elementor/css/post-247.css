@@ -3,5 +3,5 @@
 .elementor-element-e7dec28{display:none!important;}
 /* Nombre del modelo, prominente en rojo, arriba de las pestañas */
 .sr-model-name{text-align:center;padding:22px 16px 6px;}
-.sr-model-name h2{color:#f2382c;font-size:38px;font-weight:700;line-height:1.1;margin:0;text-transform:none;letter-spacing:.5px;}
+.sr-model-name h2{color:#f2382c;font-size:40px;font-weight:800;line-height:1.1;margin:0;text-transform:none;letter-spacing:.5px;}
 @media(max-width:767px){.sr-model-name h2{font-size:27px;}}
