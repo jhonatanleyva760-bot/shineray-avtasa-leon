@@ -1,0 +1,6 @@
+Coloca aqui las fichas tecnicas oficiales de Shineray Avtasa Leon.
+Nombres exactos (minusculas, sin espacios):
+  ficha-tecnica-t30.pdf
+  ficha-tecnica-t32.pdf
+  ficha-tecnica-t50.pdf
+  ficha-tecnica-x30.pdf
