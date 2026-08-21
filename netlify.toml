@@ -59,12 +59,27 @@
     Strict-Transport-Security = "max-age=31536000; includeSubDomains"
 
 # ----------------------------------------------------------------
-# Cache larga para assets estaticos (imagenes, CSS, JS, fuentes)
+# Cache de assets estaticos. OJO: "immutable" solo es seguro en
+# archivos cuyo nombre cambia si el contenido cambia (bundles con
+# hash tipo xxxxx.bundle.min.js). Los CSS de Elementor, las imagenes
+# y los PDF en /wp-content/uploads/ SI se editan con el mismo nombre
+# -> cache larga+immutable ahi deja a los visitantes con la version
+# vieja hasta un ano. Por eso van con cache corta y revalidacion.
 # ----------------------------------------------------------------
 [[headers]]
-  for = "/wp-content/*"
+  for = "/wp-content/uploads/*"
+  [headers.values]
+    Cache-Control = "public, max-age=3600, must-revalidate"
+
+[[headers]]
+  for = "/wp-content/plugins/*"
   [headers.values]
     Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/wp-content/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800, must-revalidate"
 
 [[headers]]
   for = "/wp-includes/*"
